@@ -6,7 +6,7 @@ An independent consumer intelligence and digital product
 prototype exploring fashion pricing, fibre composition
 and material transparency.
 
-**[Explore the live demo]https://the-label-lab.lovable.app**
+**[Explore the live demo] https://the-label-lab.lovable.app**
 
 ---
 
