@@ -6,6 +6,10 @@ An independent consumer intelligence and digital product
 prototype exploring fashion pricing, fibre composition
 and material transparency.
 
+**[Explore the live demo]https://the-label-lab.lovable.app**
+
+---
+
 ## 1. Project Inspiration
 
 The project was inspired by public discussions surrounding
@@ -14,7 +18,7 @@ men's and women's clothing.
 
 I wanted to explore a simple consumer question:
 
-How easily can we compare what we actually get for our money?
+**How easily can we compare what we actually get for our money?**
 
 ## 2. Project Objectives
 
@@ -48,6 +52,12 @@ How easily can we compare what we actually get for our money?
 7. Built an interactive website using Lovable.
 8. Tested filtering and product comparison functionality.
 
+### Project Workflow
+
+Historical catalogue dataset → Python data preparation →
+Gemini API extraction → Python validation → Structured JSON →
+Lovable interactive website
+
 ## 5. Product Features
 
 - Interactive catalogue of 40 products.
@@ -69,25 +79,31 @@ How easily can we compare what we actually get for our money?
 One illustrative comparison involved two sweaters listed
 at $29.99 in the historical dataset.
 
-- Women's sweater: 100% polyester.
-- Men's sweater: 100% cotton.
+| Attribute | Women's sweater | Men's sweater |
+|---|---|---|
+| Product | Fluffy Knit Sweater with Shoulder Pads | Slim Fit Sweater |
+| Historical price | $29.99 | $29.99 |
+| Listed composition | 100% polyester | 100% cotton |
+| Natural fibre | 0% | 100% |
+| Synthetic fibre | 100% | 0% |
 
 This illustrates how identically priced garments can have
-different material compositions.
+different material compositions. The garments differ in
+design and construction, so this is not a like-for-like
+quality or pricing assessment.
 
 ## 7. Limitations
 
-This is an exploratory prototype based on a small,
-non-random historical dataset.
-
-Fibre composition alone does not establish garment quality,
-durability, sustainability or consumer value.
-
-The project does not establish systematic gender-based
-pricing or represent current retail prices.
-
-The website is an unpublished portfolio prototype,
-not a commercial consumer platform.
+- This is an exploratory prototype based on a small,
+  non-random historical dataset.
+- Fibre composition alone does not establish garment quality,
+  durability, sustainability or consumer value.
+- The project does not establish systematic gender-based
+  pricing or represent current retail prices.
+- AI-assisted extraction and rule-based validation do not
+  guarantee the accuracy of the original source data.
+- The website is a portfolio demonstration, not a
+  commercial consumer platform.
 
 ## 8. Skills Demonstrated
 
@@ -101,11 +117,24 @@ not a commercial consumer platform.
 - Digital product prototyping
 - User experience and visual storytelling
 
-## 9. Project Status
+## 9. Data Source
 
-Completed — November 2026.
+The project uses a historical H&M product catalogue
+dataset available on Kaggle.
+
+The Label Lab is an independent educational and portfolio
+project and is not affiliated with or endorsed by H&M.
+
+## 10. Project Status
+
+**Completed — November 2026**
 
 Independent portfolio project developed by Eshna Gupta.
 
-[LinkedIn](https://www.linkedin.com/in/guptaeshna/) |
-[Substack](https://substack.com/@mostlymusing)
+---
+
+## Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/guptaeshna/)
+- [Substack — Mostly Musing](https://substack.com/@mostlymusing)
+
